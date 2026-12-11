@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>শুভ জন্মদিন, হালিমা</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main>
+<header class="heading">
+  <p><time datetime="12-25">২৫ ডিসেম্বর</time> <span aria-hidden="true">✦</span> <span lang="en">Halima Tus Sadia</span></p>
+  <h1>শুভ জন্মদিন, হালিমা</h1>
+</header>
+<section class="player" aria-label="ক্যাসেট প্লেয়ার">
+  <svg viewBox="0 0 320 210" role="img" aria-label="ক্যাসেট টেপ" id="tape">
+    <rect x="6" y="6" width="308" height="198" rx="18" fill="#f7e8d0" stroke="#2a1224" stroke-width="4"/>
+    <rect x="26" y="22" width="268" height="86" rx="8" fill="#ff5d8f"/>
+    <rect x="26" y="22" width="268" height="22" rx="8" fill="#ffb02e"/>
+    <text x="160" y="38" text-anchor="middle" font-family="Atma,sans-serif" font-size="14" fill="#2a1a14" font-weight="600">SIDE A · ২৫ ডিসেম্বর</text>
+    <text id="lab" x="160" y="80" text-anchor="middle" font-family="Atma,sans-serif" font-size="24" fill="#fff6e0" font-weight="600">হালিমা তুস সাদিয়া</text>
+    <rect x="60" y="118" width="200" height="56" rx="28" fill="#2a1a14"/>
+    <rect x="96" y="126" width="128" height="40" rx="20" fill="#f3e6c8"/>
+    <g class="reel"><circle cx="96" cy="146" r="17" fill="#2a1a14"/><path d="M96 130v32M80 146h32M84.7 134.7l22.6 22.6M107.3 134.7l-22.6 22.6" stroke="#f3e6c8" stroke-width="3"/><circle cx="96" cy="146" r="5" fill="#f3e6c8"/></g>
+    <g class="reel"><circle cx="224" cy="146" r="17" fill="#2a1a14"/><path d="M224 130v32M208 146h32M212.7 134.7l22.6 22.6M235.3 134.7l-22.6 22.6" stroke="#f3e6c8" stroke-width="3"/><circle cx="224" cy="146" r="5" fill="#f3e6c8"/></g>
+    <path d="M40 204l16-30h208l16 30z" fill="#2a1a14" opacity=".12"/>
+    <g fill="#2a1a14"><circle cx="22" cy="22" r="4"/><circle cx="298" cy="22" r="4"/><circle cx="22" cy="188" r="4"/><circle cx="298" cy="188" r="4"/></g>
+  </svg>
+  <div class="controls">
+    <button type="button" id="previous" aria-label="আগের ট্র্যাক" disabled>◀◀</button>
+    <button type="button" id="play" aria-controls="tracks">▶ জন্মদিনের চিঠি বাজাও</button>
+    <button type="button" id="next" aria-label="পরের ট্র্যাক" disabled>▶▶</button>
+  </div>
+  <div class="track-list" aria-label="ট্র্যাক তালিকা">
+    <button type="button" data-track="0" disabled>০১ · ২৫ ডিসেম্বরের গল্প</button>
+    <button type="button" data-track="1" disabled>০২ · তোমার জন্য কিছু কথা</button>
+  </div>
+  <p id="status" role="status">প্লে চাপলে ছবি আর চিঠি খুলবে</p>
+</section>
+<div id="tracks">
+    <section id="story" class="track" hidden aria-labelledby="story-title">
+      <figure>
+        <div class="childhood-frame">
+          <img src="images/childhood.png" width="1047" height="1280" alt="লাল পোশাকে হালিমার ছোটবেলার ছবি">
+        </div>
+        <figcaption>পাশের ছবিতে যে মেয়েটা আছে, তার নাম হালিমা তুস সাদিয়া। নামটাও তার মতোই সুন্দর, মাশাআল্লাহ।</figcaption>
+      </figure>
+      <div class="letter intro">
+        <h2 id="story-title">২৫ ডিসেম্বরের গল্প</h2>
+        <p>২৫ ডিসেম্বর, আজকের এই দিনেই এই ধনাত্মক দুনিয়ায় তার আগমন হয়েছিল। মেয়েটা এমনিতে খুবই ভালো, খুব ভালো মনের অধিকারী। তবে মাঝেমধ্যে খুব রেগে যায়। তার ফল হলো, সে ব্লক করে দেয়।</p>
+        <p>সে প্রথম আমাকে ব্লক করেছিল ১৩ সেপ্টেম্বর ২০২৫-এ। তারপর তার মনের কোনো এক ডাকে হয়তো ব্লকটা খুলে দিয়েছিল। সরি, আমিই অনেকবার বলেছিলাম ব্লক খুলে দিতে। এরপর মায়া করে খুলে দিয়েছিল।</p>
+        <p>আজ তার শুভ জন্মদিন। শুভ জন্মদিন, হালিমা! একটা মজার কথা হলো, সে আবার আমাকে ব্লক করে দিয়েছে।</p>
+      </div>
+    </section>
+
+
+      <section id="wish" class="track" hidden aria-labelledby="wish-title">
+      <figure>
+        <img src="images/portrait.png" width="960" height="1280" alt="জানালার পাশে বসে থাকা হালিমার ছবি" loading="lazy">
+      </figure>
+      <div class="letter">
+        <h2 id="wish-title">তোমার জন্য কিছু কথা</h2>
+        <p class="english-wish" lang="en">Happy birthday to you, prettiest human being! Many happy returns of the day.</p>
+        <p>তোমার এই জন্মদিনে হৃদয় থেকে দোয়া রইল। তুমি সব সময় ভালো থাকো, সুস্থ থাকো, হাসিখুশি থাকো। জীবনে খুব উজ্জ্বল হও, অনেক দূর এগিয়ে যাও। তোমার চলার পথ মসৃণ হোক।</p>
+        <p>আসলে জীবনের চলার পথ কখনোই পুরোপুরি মসৃণ হয় না। কিন্তু আমি মন থেকে দোয়া করি, তোমার জীবনের কঠিন সময়গুলো খুব তাড়াতাড়ি কেটে যাক। তোমার মনের নেক আশাগুলো পূর্ণ হোক।</p>
+        <p class="signature">ইতি,<br>সেই জেদি ছেলে, নাছোড়বান্দা <strong>“সাব্বির”</strong></p>
+      </div>
+      </section>
+
+</div>
+</main>
+</body>
+</html>
